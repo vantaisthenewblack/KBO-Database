@@ -1,0 +1,5267 @@
+{
+  "50904": {
+    "BIRTH_DATE": "2001-03-09",
+    "HEIGHT_CM": 191.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "77263": {
+    "BIRTH_DATE": "1988-08-28",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "61145": {
+    "BIRTH_DATE": "1992-08-04",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55167": {
+    "BIRTH_DATE": "2005-01-14",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50106": {
+    "BIRTH_DATE": "1997-03-07",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55130": {
+    "BIRTH_DATE": "1999-09-13",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "61101": {
+    "BIRTH_DATE": "1992-11-20",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55146": {
+    "BIRTH_DATE": "1993-12-26",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 102.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67143": {
+    "BIRTH_DATE": "1998-12-02",
+    "HEIGHT_CM": 191.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "75867": {
+    "BIRTH_DATE": "1985-03-07",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51111": {
+    "BIRTH_DATE": "2002-04-10",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65109": {
+    "BIRTH_DATE": "1995-05-26",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54119": {
+    "BIRTH_DATE": "1995-05-03",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63950": {
+    "BIRTH_DATE": "1995-02-24",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51526": {
+    "BIRTH_DATE": "2002-10-03",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53139": {
+    "BIRTH_DATE": "2004-03-27",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69134": {
+    "BIRTH_DATE": "1996-03-26",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68419": {
+    "BIRTH_DATE": "1995-01-22",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69108": {
+    "BIRTH_DATE": "1999-07-02",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55122": {
+    "BIRTH_DATE": "2006-09-11",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63145": {
+    "BIRTH_DATE": "1994-11-24",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63248": {
+    "BIRTH_DATE": "1995-01-13",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55138": {
+    "BIRTH_DATE": "1999-01-25",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51154": {
+    "BIRTH_DATE": "1998-08-31",
+    "HEIGHT_CM": 179.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68159": {
+    "BIRTH_DATE": "1999-05-18",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 108.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64596": {
+    "BIRTH_DATE": "1994-05-02",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55121": {
+    "BIRTH_DATE": "2006-04-12",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69159": {
+    "BIRTH_DATE": "1999-08-19",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 99.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65411": {
+    "BIRTH_DATE": "1996-12-08",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55730": {
+    "BIRTH_DATE": "1994-04-25",
+    "HEIGHT_CM": 198.0,
+    "WEIGHT_KG": 115.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65769": {
+    "BIRTH_DATE": "1995-10-03",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "61666": {
+    "BIRTH_DATE": "1993-01-03",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55743": {
+    "BIRTH_DATE": "2006-11-07",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54755": {
+    "BIRTH_DATE": "1996-12-10",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51715": {
+    "BIRTH_DATE": "2002-11-16",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53754": {
+    "BIRTH_DATE": "2004-05-31",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "76715": {
+    "BIRTH_DATE": "1987-03-25",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 113.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63765": {
+    "BIRTH_DATE": "1994-06-03",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52731": {
+    "BIRTH_DATE": "2003-03-02",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 103.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69213": {
+    "BIRTH_DATE": "1999-05-15",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "60768": {
+    "BIRTH_DATE": "1990-07-03",
+    "HEIGHT_CM": 192.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52701": {
+    "BIRTH_DATE": "2003-12-23",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54768": {
+    "BIRTH_DATE": "2004-11-02",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67703": {
+    "BIRTH_DATE": "1994-09-09",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65707": {
+    "BIRTH_DATE": "1992-08-10",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54729": {
+    "BIRTH_DATE": "2005-08-22",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65056": {
+    "BIRTH_DATE": "1996-10-04",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 72.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65117": {
+    "BIRTH_DATE": "1996-10-20",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55764": {
+    "BIRTH_DATE": "2006-05-13",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50705": {
+    "BIRTH_DATE": "1997-04-03",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54702": {
+    "BIRTH_DATE": "2005-08-27",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50711": {
+    "BIRTH_DATE": "2001-07-07",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50848": {
+    "BIRTH_DATE": "2001-04-30",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55860": {
+    "BIRTH_DATE": "2006-04-17",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51897": {
+    "BIRTH_DATE": "2002-05-08",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53892": {
+    "BIRTH_DATE": "2004-09-11",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "73211": {
+    "BIRTH_DATE": "1984-03-11",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54833": {
+    "BIRTH_DATE": "1994-03-22",
+    "HEIGHT_CM": 194.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65343": {
+    "BIRTH_DATE": "1996-10-10",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55855": {
+    "BIRTH_DATE": "1994-12-28",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68043": {
+    "BIRTH_DATE": "1999-04-14",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54802": {
+    "BIRTH_DATE": "2005-07-26",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50812": {
+    "BIRTH_DATE": "2001-05-10",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51867": {
+    "BIRTH_DATE": "2002-07-12",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68856": {
+    "BIRTH_DATE": "1999-06-11",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52809": {
+    "BIRTH_DATE": "2002-04-16",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68092": {
+    "BIRTH_DATE": "1997-01-15",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "77829": {
+    "BIRTH_DATE": "1988-07-22",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62869": {
+    "BIRTH_DATE": "1989-11-28",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53898": {
+    "BIRTH_DATE": "2004-05-28",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54803": {
+    "BIRTH_DATE": "2003-10-16",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "61895": {
+    "BIRTH_DATE": "1992-10-02",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "60841": {
+    "BIRTH_DATE": "1991-08-13",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "66858": {
+    "BIRTH_DATE": "1997-10-22",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 103.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "61365": {
+    "BIRTH_DATE": "1988-11-21",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "61268": {
+    "BIRTH_DATE": "1992-08-23",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 104.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63960": {
+    "BIRTH_DATE": "1990-11-04",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63492": {
+    "BIRTH_DATE": "1994-03-18",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 76.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "77446": {
+    "BIRTH_DATE": "1987-07-13",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53375": {
+    "BIRTH_DATE": "1996-01-30",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 109.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55460": {
+    "BIRTH_DATE": "1995-08-19",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51460": {
+    "BIRTH_DATE": "2001-10-11",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69446": {
+    "BIRTH_DATE": "2000-04-06",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68415": {
+    "BIRTH_DATE": "1999-09-22",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50464": {
+    "BIRTH_DATE": "2000-08-26",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 79.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55455": {
+    "BIRTH_DATE": "2006-01-01",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54443": {
+    "BIRTH_DATE": "1996-11-02",
+    "HEIGHT_CM": 198.0,
+    "WEIGHT_KG": 113.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62360": {
+    "BIRTH_DATE": "1992-03-02",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 101.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "73801": {
+    "BIRTH_DATE": "1984-03-17",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50430": {
+    "BIRTH_DATE": "2001-03-27",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "78352": {
+    "BIRTH_DATE": "1985-08-25",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65320": {
+    "BIRTH_DATE": "1997-01-07",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 104.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65062": {
+    "BIRTH_DATE": "1990-09-16",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54401": {
+    "BIRTH_DATE": "2001-10-15",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54404": {
+    "BIRTH_DATE": "2005-07-13",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51454": {
+    "BIRTH_DATE": "2002-05-19",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 102.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "60146": {
+    "BIRTH_DATE": "1991-11-20",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53455": {
+    "BIRTH_DATE": "2004-08-14",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50441": {
+    "BIRTH_DATE": "2001-11-03",
+    "HEIGHT_CM": 191.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "75421": {
+    "BIRTH_DATE": "1982-07-15",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62146": {
+    "BIRTH_DATE": "1989-10-11",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54467": {
+    "BIRTH_DATE": "2005-05-09",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "66451": {
+    "BIRTH_DATE": "1997-03-05",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54944": {
+    "BIRTH_DATE": "1991-03-26",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 104.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65933": {
+    "BIRTH_DATE": "1997-02-17",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68900": {
+    "BIRTH_DATE": "2000-02-10",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65949": {
+    "BIRTH_DATE": "1996-10-10",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67954": {
+    "BIRTH_DATE": "1998-06-07",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55903": {
+    "BIRTH_DATE": "1996-07-09",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52902": {
+    "BIRTH_DATE": "2003-10-11",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69969": {
+    "BIRTH_DATE": "1999-07-06",
+    "HEIGHT_CM": 194.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54904": {
+    "BIRTH_DATE": "2002-01-05",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64995": {
+    "BIRTH_DATE": "1995-02-24",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55912": {
+    "BIRTH_DATE": "1997-05-23",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68902": {
+    "BIRTH_DATE": "1999-02-04",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63959": {
+    "BIRTH_DATE": "1990-04-16",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55995": {
+    "BIRTH_DATE": "2006-10-26",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67962": {
+    "BIRTH_DATE": "1999-02-09",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53973": {
+    "BIRTH_DATE": "2004-05-11",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64580": {
+    "BIRTH_DATE": "1996-01-02",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "66920": {
+    "BIRTH_DATE": "1997-04-28",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52995": {
+    "BIRTH_DATE": "2003-05-17",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68639": {
+    "BIRTH_DATE": "1999-09-06",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 79.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52903": {
+    "BIRTH_DATE": "1998-12-21",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52992": {
+    "BIRTH_DATE": "2003-06-30",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53919": {
+    "BIRTH_DATE": "2004-04-21",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54913": {
+    "BIRTH_DATE": "2001-09-07",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54903": {
+    "BIRTH_DATE": "2005-03-31",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "66965": {
+    "BIRTH_DATE": "1993-03-18",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "77211": {
+    "BIRTH_DATE": "1989-01-02",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50992": {
+    "BIRTH_DATE": "2001-04-07",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67956": {
+    "BIRTH_DATE": "1998-03-21",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54900": {
+    "BIRTH_DATE": "2005-07-16",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50650": {
+    "BIRTH_DATE": "2001-12-19",
+    "HEIGHT_CM": 192.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "73117": {
+    "BIRTH_DATE": "1985-01-21",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69054": {
+    "BIRTH_DATE": "1995-11-24",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55046": {
+    "BIRTH_DATE": "2006-11-28",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55032": {
+    "BIRTH_DATE": "1995-06-10",
+    "HEIGHT_CM": 196.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67419": {
+    "BIRTH_DATE": "1995-02-04",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64001": {
+    "BIRTH_DATE": "1991-09-16",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50030": {
+    "BIRTH_DATE": "2001-09-16",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52060": {
+    "BIRTH_DATE": "2003-10-11",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50859": {
+    "BIRTH_DATE": "2001-04-23",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69041": {
+    "BIRTH_DATE": "2001-01-23",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69047": {
+    "BIRTH_DATE": "2000-02-12",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54354": {
+    "BIRTH_DATE": "1996-12-10",
+    "HEIGHT_CM": 192.0,
+    "WEIGHT_KG": 104.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65060": {
+    "BIRTH_DATE": "1995-05-31",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65048": {
+    "BIRTH_DATE": "1992-07-24",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69113": {
+    "BIRTH_DATE": "2000-11-16",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54063": {
+    "BIRTH_DATE": "2004-10-16",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64768": {
+    "BIRTH_DATE": "1995-06-27",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69032": {
+    "BIRTH_DATE": "1990-10-14",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65516": {
+    "BIRTH_DATE": "1996-09-29",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68896": {
+    "BIRTH_DATE": "1998-11-23",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "79140": {
+    "BIRTH_DATE": "1989-09-19",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55043": {
+    "BIRTH_DATE": "2006-08-21",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55040": {
+    "BIRTH_DATE": "2006-01-21",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51058": {
+    "BIRTH_DATE": "1998-11-30",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67048": {
+    "BIRTH_DATE": "1997-12-05",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68050": {
+    "BIRTH_DATE": "1999-07-29",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53006": {
+    "BIRTH_DATE": "2004-07-12",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62528": {
+    "BIRTH_DATE": "1993-06-14",
+    "HEIGHT_CM": 192.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64017": {
+    "BIRTH_DATE": "1994-02-18",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50596": {
+    "BIRTH_DATE": "2001-07-20",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55532": {
+    "BIRTH_DATE": "1997-01-17",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55536": {
+    "BIRTH_DATE": "1996-03-25",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68556": {
+    "BIRTH_DATE": "1995-11-16",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67539": {
+    "BIRTH_DATE": "1998-03-16",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 109.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54537": {
+    "BIRTH_DATE": "2001-05-10",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65522": {
+    "BIRTH_DATE": "1995-02-27",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51594": {
+    "BIRTH_DATE": "2002-06-20",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68242": {
+    "BIRTH_DATE": "1999-03-27",
+    "HEIGHT_CM": 192.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55566": {
+    "BIRTH_DATE": "2005-11-16",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64021": {
+    "BIRTH_DATE": "1995-11-30",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52530": {
+    "BIRTH_DATE": "2003-12-10",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50556": {
+    "BIRTH_DATE": "2001-10-10",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52528": {
+    "BIRTH_DATE": "1995-10-01",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69594": {
+    "BIRTH_DATE": "1999-04-02",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 106.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51546": {
+    "BIRTH_DATE": "2000-03-17",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62363": {
+    "BIRTH_DATE": "1993-06-25",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "76430": {
+    "BIRTH_DATE": "1988-01-02",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63543": {
+    "BIRTH_DATE": "1990-06-12",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67588": {
+    "BIRTH_DATE": "1999-02-26",
+    "HEIGHT_CM": 197.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54503": {
+    "BIRTH_DATE": "2005-05-27",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55526": {
+    "BIRTH_DATE": "1992-06-07",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63512": {
+    "BIRTH_DATE": "1994-06-10",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55503": {
+    "BIRTH_DATE": "2006-10-20",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 71.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51516": {
+    "BIRTH_DATE": "2002-07-05",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "60559": {
+    "BIRTH_DATE": "1989-03-10",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55568": {
+    "BIRTH_DATE": "2006-01-21",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54608": {
+    "BIRTH_DATE": "2003-07-08",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50604": {
+    "BIRTH_DATE": "2000-11-15",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54610": {
+    "BIRTH_DATE": "2004-07-28",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54640": {
+    "BIRTH_DATE": "1993-02-08",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69516": {
+    "BIRTH_DATE": "2000-07-10",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69620": {
+    "BIRTH_DATE": "2000-01-03",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "66609": {
+    "BIRTH_DATE": "1996-04-18",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55633": {
+    "BIRTH_DATE": "1994-10-17",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 102.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50662": {
+    "BIRTH_DATE": "2001-08-23",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "63342": {
+    "BIRTH_DATE": "1994-09-04",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68619": {
+    "BIRTH_DATE": "1995-04-25",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67640": {
+    "BIRTH_DATE": "1998-03-02",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55610": {
+    "BIRTH_DATE": "2006-12-15",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65665": {
+    "BIRTH_DATE": "1992-08-10",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69745": {
+    "BIRTH_DATE": "2000-09-15",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "77637": {
+    "BIRTH_DATE": "1988-03-01",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52641": {
+    "BIRTH_DATE": "2002-07-30",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53613": {
+    "BIRTH_DATE": "2004-04-20",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50641": {
+    "BIRTH_DATE": "2001-08-02",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51994": {
+    "BIRTH_DATE": "2001-11-21",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52639": {
+    "BIRTH_DATE": "2003-09-10",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "76225": {
+    "BIRTH_DATE": "1988-02-02",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53615": {
+    "BIRTH_DATE": "2005-01-07",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51648": {
+    "BIRTH_DATE": "2002-06-16",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68928": {
+    "BIRTH_DATE": "1999-02-24",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55663": {
+    "BIRTH_DATE": "2006-08-26",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "60337": {
+    "BIRTH_DATE": "1991-05-08",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62951": {
+    "BIRTH_DATE": "1994-02-27",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54645": {
+    "BIRTH_DATE": "2002-09-08",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62754": {
+    "BIRTH_DATE": "1993-04-16",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53609": {
+    "BIRTH_DATE": "2004-04-12",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55632": {
+    "BIRTH_DATE": "2006-05-18",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55646": {
+    "BIRTH_DATE": "2006-04-18",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69643": {
+    "BIRTH_DATE": "2000-10-16",
+    "HEIGHT_CM": 195.0,
+    "WEIGHT_KG": 101.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55221": {
+    "BIRTH_DATE": "2004-11-03",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69205": {
+    "BIRTH_DATE": "2000-05-29",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55239": {
+    "BIRTH_DATE": "1996-04-23",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68249": {
+    "BIRTH_DATE": "1999-07-16",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54263": {
+    "BIRTH_DATE": "2005-06-03",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67266": {
+    "BIRTH_DATE": "1998-03-10",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68830": {
+    "BIRTH_DATE": "1999-05-15",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "66291": {
+    "BIRTH_DATE": "1997-11-01",
+    "HEIGHT_CM": 192.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "65639": {
+    "BIRTH_DATE": "1996-01-29",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68220": {
+    "BIRTH_DATE": "1999-05-28",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55215": {
+    "BIRTH_DATE": "2003-05-01",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55268": {
+    "BIRTH_DATE": "2006-07-02",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "51264": {
+    "BIRTH_DATE": "2001-05-11",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55257": {
+    "BIRTH_DATE": "1994-01-31",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 102.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55267": {
+    "BIRTH_DATE": "2006-09-11",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68200": {
+    "BIRTH_DATE": "1999-05-07",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67263": {
+    "BIRTH_DATE": "1994-12-21",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50211": {
+    "BIRTH_DATE": "2000-09-30",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 76.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67246": {
+    "BIRTH_DATE": "1993-11-29",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50206": {
+    "BIRTH_DATE": "2001-05-01",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "61643": {
+    "BIRTH_DATE": "1992-09-29",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52204": {
+    "BIRTH_DATE": "2003-06-04",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52206": {
+    "BIRTH_DATE": "2001-07-23",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "68269": {
+    "BIRTH_DATE": "1998-05-17",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52202": {
+    "BIRTH_DATE": "2003-10-10",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "72523": {
+    "BIRTH_DATE": "1983-02-08",
+    "HEIGHT_CM": 179.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53259": {
+    "BIRTH_DATE": "2004-06-03",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53262": {
+    "BIRTH_DATE": "2002-01-01",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52330": {
+    "BIRTH_DATE": "2000-01-30",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55348": {
+    "BIRTH_DATE": "1997-02-27",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55322": {
+    "BIRTH_DATE": "1995-07-09",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69045": {
+    "BIRTH_DATE": "1992-12-04",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67116": {
+    "BIRTH_DATE": "1998-04-14",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55342": {
+    "BIRTH_DATE": "1994-03-08",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53301": {
+    "BIRTH_DATE": "2004-02-08",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67828": {
+    "BIRTH_DATE": "1994-04-26",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "64350": {
+    "BIRTH_DATE": "1995-05-07",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "52395": {
+    "BIRTH_DATE": "2003-07-04",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "66018": {
+    "BIRTH_DATE": "1991-09-01",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69360": {
+    "BIRTH_DATE": "1999-02-04",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55313": {
+    "BIRTH_DATE": "2006-04-13",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "76118": {
+    "BIRTH_DATE": "1987-07-31",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54319": {
+    "BIRTH_DATE": "2005-03-07",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "50036": {
+    "BIRTH_DATE": "2001-12-14",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "69328": {
+    "BIRTH_DATE": "2000-11-09",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54368": {
+    "BIRTH_DATE": "2004-02-27",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "53164": {
+    "BIRTH_DATE": "2004-07-09",
+    "HEIGHT_CM": 194.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55394": {
+    "BIRTH_DATE": "2006-03-23",
+    "HEIGHT_CM": 192.0,
+    "WEIGHT_KG": 103.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "67365": {
+    "BIRTH_DATE": "1998-12-16",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 103.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55396": {
+    "BIRTH_DATE": "2006-10-20",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55301": {
+    "BIRTH_DATE": "2001-03-02",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54362": {
+    "BIRTH_DATE": "2005-05-07",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55300": {
+    "BIRTH_DATE": "2002-07-17",
+    "HEIGHT_CM": 191.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "54363": {
+    "BIRTH_DATE": "2005-10-22",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55377": {
+    "BIRTH_DATE": "2006-09-23",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55359": {
+    "BIRTH_DATE": "2006-12-22",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "55382": {
+    "BIRTH_DATE": "2006-04-23",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 1
+  },
+  "62558": {
+    "BIRTH_DATE": "1994-07-31",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "54166": {
+    "BIRTH_DATE": "2004-08-04",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "65207": {
+    "BIRTH_DATE": "1996-01-21",
+    "HEIGHT_CM": 171.0,
+    "WEIGHT_KG": 67.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53123": {
+    "BIRTH_DATE": "1993-10-14",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68119": {
+    "BIRTH_DATE": "1997-02-20",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "76290": {
+    "BIRTH_DATE": "1988-01-12",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66108": {
+    "BIRTH_DATE": "1993-11-21",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69100": {
+    "BIRTH_DATE": "1997-01-11",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52103": {
+    "BIRTH_DATE": "2003-07-18",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 76.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "62415": {
+    "BIRTH_DATE": "1990-02-24",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69102": {
+    "BIRTH_DATE": "2000-07-19",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55164": {
+    "BIRTH_DATE": "2006-03-22",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "79109": {
+    "BIRTH_DATE": "1990-03-12",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "79365": {
+    "BIRTH_DATE": "1990-04-07",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "50054": {
+    "BIRTH_DATE": "1997-10-30",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52154": {
+    "BIRTH_DATE": "2003-03-04",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "68110": {
+    "BIRTH_DATE": "1999-02-20",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "51100": {
+    "BIRTH_DATE": "2002-06-17",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52105": {
+    "BIRTH_DATE": "2003-11-15",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "66162": {
+    "BIRTH_DATE": "1998-01-30",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54156": {
+    "BIRTH_DATE": "2000-02-15",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50108": {
+    "BIRTH_DATE": "2001-08-18",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67504": {
+    "BIRTH_DATE": "1998-03-18",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52121": {
+    "BIRTH_DATE": "2003-08-15",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65905": {
+    "BIRTH_DATE": "1996-07-01",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 73.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55712": {
+    "BIRTH_DATE": "2002-07-23",
+    "HEIGHT_CM": 172.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51762": {
+    "BIRTH_DATE": "2002-06-28",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "53764": {
+    "BIRTH_DATE": "2004-04-20",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55703": {
+    "BIRTH_DATE": "1995-12-18",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 79.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "62700": {
+    "BIRTH_DATE": "1994-02-25",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "77532": {
+    "BIRTH_DATE": "1988-03-18",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "79192": {
+    "BIRTH_DATE": "1990-02-06",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "78288": {
+    "BIRTH_DATE": "1989-08-27",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "66657": {
+    "BIRTH_DATE": "1997-07-21",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54795": {
+    "BIRTH_DATE": "1999-10-16",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55734": {
+    "BIRTH_DATE": "1997-11-25",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66704": {
+    "BIRTH_DATE": "1997-06-10",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "65703": {
+    "BIRTH_DATE": "1996-10-07",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 79.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69737": {
+    "BIRTH_DATE": "2000-12-03",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50707": {
+    "BIRTH_DATE": "2000-01-30",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64006": {
+    "BIRTH_DATE": "1995-04-28",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68700": {
+    "BIRTH_DATE": "1999-03-31",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52704": {
+    "BIRTH_DATE": "2001-09-14",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 65.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "76812": {
+    "BIRTH_DATE": "1988-02-24",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "79608": {
+    "BIRTH_DATE": "1990-07-02",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52764": {
+    "BIRTH_DATE": "2003-07-11",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "52769": {
+    "BIRTH_DATE": "1997-12-12",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 102.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50704": {
+    "BIRTH_DATE": "2001-09-28",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69766": {
+    "BIRTH_DATE": "2000-05-30",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66715": {
+    "BIRTH_DATE": "1994-01-28",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50709": {
+    "BIRTH_DATE": "2001-07-27",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55710": {
+    "BIRTH_DATE": "2004-03-07",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52803": {
+    "BIRTH_DATE": "2003-02-28",
+    "HEIGHT_CM": 170.0,
+    "WEIGHT_KG": 65.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54815": {
+    "BIRTH_DATE": "2001-10-24",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "53827": {
+    "BIRTH_DATE": "1991-01-31",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50840": {
+    "BIRTH_DATE": "2001-07-08",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50868": {
+    "BIRTH_DATE": "1996-07-16",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50854": {
+    "BIRTH_DATE": "1997-07-23",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "51868": {
+    "BIRTH_DATE": "2002-07-08",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "67893": {
+    "BIRTH_DATE": "1998-03-30",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "62895": {
+    "BIRTH_DATE": "1989-08-09",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52804": {
+    "BIRTH_DATE": "1999-01-20",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "66864": {
+    "BIRTH_DATE": "1997-01-27",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54812": {
+    "BIRTH_DATE": "2003-01-03",
+    "HEIGHT_CM": 165.0,
+    "WEIGHT_KG": 68.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "75847": {
+    "BIRTH_DATE": "1987-02-28",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "79456": {
+    "BIRTH_DATE": "1986-02-27",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "51865": {
+    "BIRTH_DATE": "2002-04-04",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "55832": {
+    "BIRTH_DATE": "2006-11-21",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "76802": {
+    "BIRTH_DATE": "1987-03-09",
+    "HEIGHT_CM": 172.0,
+    "WEIGHT_KG": 72.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55844": {
+    "BIRTH_DATE": "1992-04-09",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 99.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "60558": {
+    "BIRTH_DATE": "1991-11-18",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54806": {
+    "BIRTH_DATE": "2005-01-06",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55897": {
+    "BIRTH_DATE": "2001-11-23",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 76.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "62934": {
+    "BIRTH_DATE": "1993-05-01",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "68868": {
+    "BIRTH_DATE": "1999-03-25",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69804": {
+    "BIRTH_DATE": "1995-11-21",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66662": {
+    "BIRTH_DATE": "1998-01-25",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "66917": {
+    "BIRTH_DATE": "1997-12-29",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54805": {
+    "BIRTH_DATE": "2005-07-12",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "68805": {
+    "BIRTH_DATE": "1999-08-20",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69813": {
+    "BIRTH_DATE": "1990-10-29",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67900": {
+    "BIRTH_DATE": "1998-07-16",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "71837": {
+    "BIRTH_DATE": "1982-09-13",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69825": {
+    "BIRTH_DATE": "2000-06-14",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67807": {
+    "BIRTH_DATE": "1998-04-10",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52807": {
+    "BIRTH_DATE": "1999-07-22",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69207": {
+    "BIRTH_DATE": "1996-08-10",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67449": {
+    "BIRTH_DATE": "1999-02-02",
+    "HEIGHT_CM": 163.0,
+    "WEIGHT_KG": 62.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "62404": {
+    "BIRTH_DATE": "1993-02-12",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54400": {
+    "BIRTH_DATE": "1996-11-19",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69418": {
+    "BIRTH_DATE": "2000-09-02",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69442": {
+    "BIRTH_DATE": "2000-04-14",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "50458": {
+    "BIRTH_DATE": "2001-03-08",
+    "HEIGHT_CM": 163.0,
+    "WEIGHT_KG": 64.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "62234": {
+    "BIRTH_DATE": "1994-01-13",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65586": {
+    "BIRTH_DATE": "1992-10-24",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "74540": {
+    "BIRTH_DATE": "1985-08-18",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "54408": {
+    "BIRTH_DATE": "2003-02-06",
+    "HEIGHT_CM": 173.0,
+    "WEIGHT_KG": 72.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52415": {
+    "BIRTH_DATE": "2003-02-04",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52430": {
+    "BIRTH_DATE": "2003-08-24",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65040": {
+    "BIRTH_DATE": "1996-03-31",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66406": {
+    "BIRTH_DATE": "1993-08-14",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 68.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "61404": {
+    "BIRTH_DATE": "1988-11-09",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55440": {
+    "BIRTH_DATE": "2006-03-10",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69428": {
+    "BIRTH_DATE": "1999-10-26",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "51407": {
+    "BIRTH_DATE": "1999-06-03",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69416": {
+    "BIRTH_DATE": "2000-08-01",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "75125": {
+    "BIRTH_DATE": "1986-07-10",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 107.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 10
+  },
+  "66409": {
+    "BIRTH_DATE": "1993-08-03",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69403": {
+    "BIRTH_DATE": "2000-04-13",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55438": {
+    "BIRTH_DATE": "2006-03-03",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68463": {
+    "BIRTH_DATE": "1999-06-24",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "65132": {
+    "BIRTH_DATE": "1996-10-30",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "67005": {
+    "BIRTH_DATE": "1997-08-29",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 70.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52424": {
+    "BIRTH_DATE": "1999-12-26",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54460": {
+    "BIRTH_DATE": "2005-07-16",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53411": {
+    "BIRTH_DATE": "2003-10-14",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "55435": {
+    "BIRTH_DATE": "2006-11-20",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51903": {
+    "BIRTH_DATE": "1998-07-13",
+    "HEIGHT_CM": 172.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "50902": {
+    "BIRTH_DATE": "2001-01-18",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "62907": {
+    "BIRTH_DATE": "1993-02-06",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51907": {
+    "BIRTH_DATE": "2002-07-30",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "79215": {
+    "BIRTH_DATE": "1990-09-08",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69992": {
+    "BIRTH_DATE": "2000-06-24",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 70.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69995": {
+    "BIRTH_DATE": "1996-10-16",
+    "HEIGHT_CM": 179.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50906": {
+    "BIRTH_DATE": "1997-07-16",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "51996": {
+    "BIRTH_DATE": "2002-04-25",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "63260": {
+    "BIRTH_DATE": "1994-07-17",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "51344": {
+    "BIRTH_DATE": "2002-01-01",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "63963": {
+    "BIRTH_DATE": "1990-12-30",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66606": {
+    "BIRTH_DATE": "1997-03-23",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67905": {
+    "BIRTH_DATE": "1994-04-01",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "68904": {
+    "BIRTH_DATE": "2000-01-30",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68912": {
+    "BIRTH_DATE": "1999-11-02",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "50996": {
+    "BIRTH_DATE": "2001-05-30",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54908": {
+    "BIRTH_DATE": "2001-03-15",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69203": {
+    "BIRTH_DATE": "2000-10-28",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64101": {
+    "BIRTH_DATE": "1994-05-17",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 73.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50903": {
+    "BIRTH_DATE": "2001-10-19",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50600": {
+    "BIRTH_DATE": "2000-05-02",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 72.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "62244": {
+    "BIRTH_DATE": "1990-01-09",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "64022": {
+    "BIRTH_DATE": "1995-09-01",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "53992": {
+    "BIRTH_DATE": "2004-04-26",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69980": {
+    "BIRTH_DATE": "2000-04-20",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50901": {
+    "BIRTH_DATE": "2001-02-27",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68504": {
+    "BIRTH_DATE": "1995-06-03",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52001": {
+    "BIRTH_DATE": "2003-08-22",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64004": {
+    "BIRTH_DATE": "1995-11-21",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 71.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "79240": {
+    "BIRTH_DATE": "1990-08-26",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 69.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "76313": {
+    "BIRTH_DATE": "1987-07-28",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69056": {
+    "BIRTH_DATE": "2000-04-13",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 70.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55013": {
+    "BIRTH_DATE": "1994-06-01",
+    "HEIGHT_CM": 0.0,
+    "WEIGHT_KG": 0.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67644": {
+    "BIRTH_DATE": "1994-12-07",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64504": {
+    "BIRTH_DATE": "1992-02-24",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "79402": {
+    "BIRTH_DATE": "1990-03-23",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 68.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "78548": {
+    "BIRTH_DATE": "1990-01-17",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "67025": {
+    "BIRTH_DATE": "1990-05-24",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 102.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67006": {
+    "BIRTH_DATE": "1998-05-29",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 72.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "51003": {
+    "BIRTH_DATE": "1998-09-12",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "64007": {
+    "BIRTH_DATE": "1991-04-06",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "66706": {
+    "BIRTH_DATE": "1993-09-30",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64115": {
+    "BIRTH_DATE": "1995-11-21",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "64166": {
+    "BIRTH_DATE": "1995-06-12",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52002": {
+    "BIRTH_DATE": "2003-07-03",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50066": {
+    "BIRTH_DATE": "2001-04-13",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "68089": {
+    "BIRTH_DATE": "1999-08-06",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 81.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "51013": {
+    "BIRTH_DATE": "2002-08-16",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 69.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "51007": {
+    "BIRTH_DATE": "2002-07-05",
+    "HEIGHT_CM": 179.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50092": {
+    "BIRTH_DATE": "2001-07-26",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69064": {
+    "BIRTH_DATE": "1999-12-08",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51005": {
+    "BIRTH_DATE": "1996-07-12",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54097": {
+    "BIRTH_DATE": "2005-07-22",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "73113": {
+    "BIRTH_DATE": "1984-03-31",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": null,
+    "BAT_HAND": null,
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 10
+  },
+  "64012": {
+    "BIRTH_DATE": "1991-08-02",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55005": {
+    "BIRTH_DATE": "2006-02-22",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55509": {
+    "BIRTH_DATE": "2003-02-01",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "55530": {
+    "BIRTH_DATE": "2002-10-17",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54529": {
+    "BIRTH_DATE": "1994-10-05",
+    "HEIGHT_CM": 196.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "양",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "78513": {
+    "BIRTH_DATE": "1986-02-25",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "68205": {
+    "BIRTH_DATE": "1999-06-30",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 73.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55563": {
+    "BIRTH_DATE": "2006-01-23",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "52591": {
+    "BIRTH_DATE": "2003-09-18",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "61102": {
+    "BIRTH_DATE": "1992-07-15",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "52568": {
+    "BIRTH_DATE": "2003-09-15",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 76.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69517": {
+    "BIRTH_DATE": "2000-08-11",
+    "HEIGHT_CM": 189.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "62931": {
+    "BIRTH_DATE": "1989-07-15",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68507": {
+    "BIRTH_DATE": "1999-09-16",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50500": {
+    "BIRTH_DATE": "1997-12-19",
+    "HEIGHT_CM": 172.0,
+    "WEIGHT_KG": 76.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50150": {
+    "BIRTH_DATE": "1994-08-23",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "77564": {
+    "BIRTH_DATE": "1988-12-17",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54598": {
+    "BIRTH_DATE": "2004-03-20",
+    "HEIGHT_CM": 172.0,
+    "WEIGHT_KG": 72.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51551": {
+    "BIRTH_DATE": "2002-02-15",
+    "HEIGHT_CM": 190.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52504": {
+    "BIRTH_DATE": "2000-09-15",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "60523": {
+    "BIRTH_DATE": "1987-07-18",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "62802": {
+    "BIRTH_DATE": "1992-12-04",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68518": {
+    "BIRTH_DATE": "1999-08-31",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "69508": {
+    "BIRTH_DATE": "1996-01-05",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "62884": {
+    "BIRTH_DATE": "1994-01-03",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51528": {
+    "BIRTH_DATE": "2002-01-14",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "52516": {
+    "BIRTH_DATE": "2003-11-21",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55506": {
+    "BIRTH_DATE": "2006-10-29",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54567": {
+    "BIRTH_DATE": "2005-04-12",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54506": {
+    "BIRTH_DATE": "2003-10-19",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "50608": {
+    "BIRTH_DATE": "1998-12-24",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55511": {
+    "BIRTH_DATE": "2002-11-24",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "66354": {
+    "BIRTH_DATE": "1997-11-11",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "78603": {
+    "BIRTH_DATE": "1989-12-18",
+    "HEIGHT_CM": 165.0,
+    "WEIGHT_KG": 77.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "52605": {
+    "BIRTH_DATE": "2003-10-02",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "72443": {
+    "BIRTH_DATE": "1983-12-16",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 106.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "61353": {
+    "BIRTH_DATE": "1989-01-11",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64646": {
+    "BIRTH_DATE": "1995-06-05",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 72.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65653": {
+    "BIRTH_DATE": "1992-04-30",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52667": {
+    "BIRTH_DATE": "2003-05-07",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "67609": {
+    "BIRTH_DATE": "1998-02-01",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 68.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "62947": {
+    "BIRTH_DATE": "1989-10-03",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "69636": {
+    "BIRTH_DATE": "1996-12-13",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "67610": {
+    "BIRTH_DATE": "1999-02-28",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55926": {
+    "BIRTH_DATE": "2006-07-14",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 70.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "78122": {
+    "BIRTH_DATE": "1989-12-30",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "63722": {
+    "BIRTH_DATE": "1994-06-21",
+    "HEIGHT_CM": 174.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "55645": {
+    "BIRTH_DATE": "1991-08-27",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 99.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "66614": {
+    "BIRTH_DATE": "1997-03-08",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68646": {
+    "BIRTH_DATE": "1999-02-13",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "69727": {
+    "BIRTH_DATE": "2000-03-18",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50657": {
+    "BIRTH_DATE": "2001-06-05",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65610": {
+    "BIRTH_DATE": "1996-02-10",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65464": {
+    "BIRTH_DATE": "1996-10-24",
+    "HEIGHT_CM": 179.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "64560": {
+    "BIRTH_DATE": "1991-03-04",
+    "HEIGHT_CM": 173.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "78168": {
+    "BIRTH_DATE": "1989-08-22",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55637": {
+    "BIRTH_DATE": "2006-01-05",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55636": {
+    "BIRTH_DATE": "2006-12-08",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 73.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "53659": {
+    "BIRTH_DATE": "2004-05-21",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50204": {
+    "BIRTH_DATE": "2000-09-07",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "66233": {
+    "BIRTH_DATE": "1997-07-15",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "76232": {
+    "BIRTH_DATE": "1987-06-05",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "51203": {
+    "BIRTH_DATE": "2002-02-15",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55208": {
+    "BIRTH_DATE": "1992-12-04",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55252": {
+    "BIRTH_DATE": "2006-07-13",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54236": {
+    "BIRTH_DATE": "2005-03-03",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "64468": {
+    "BIRTH_DATE": "1996-01-11",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50208": {
+    "BIRTH_DATE": "2001-09-04",
+    "HEIGHT_CM": 179.0,
+    "WEIGHT_KG": 79.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "79231": {
+    "BIRTH_DATE": "1990-10-07",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 70.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64153": {
+    "BIRTH_DATE": "1991-07-15",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "66112": {
+    "BIRTH_DATE": "1997-09-07",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 106.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "66209": {
+    "BIRTH_DATE": "1993-08-30",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 73.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "67207": {
+    "BIRTH_DATE": "1998-08-05",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 68.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "78224": {
+    "BIRTH_DATE": "1988-09-22",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52267": {
+    "BIRTH_DATE": "2002-09-04",
+    "HEIGHT_CM": 193.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "63123": {
+    "BIRTH_DATE": "1994-02-09",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53554": {
+    "BIRTH_DATE": "2004-05-09",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66928": {
+    "BIRTH_DATE": "1997-08-05",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "68362": {
+    "BIRTH_DATE": "1999-02-22",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "63257": {
+    "BIRTH_DATE": "1994-07-03",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55226": {
+    "BIRTH_DATE": "2004-08-02",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69238": {
+    "BIRTH_DATE": "2000-12-06",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55224": {
+    "BIRTH_DATE": "2006-04-04",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54219": {
+    "BIRTH_DATE": "2005-03-25",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 92.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "65269": {
+    "BIRTH_DATE": "1996-05-03",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 100.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54205": {
+    "BIRTH_DATE": "2005-08-04",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54214": {
+    "BIRTH_DATE": "2001-08-21",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "51269": {
+    "BIRTH_DATE": "2002-06-16",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55216": {
+    "BIRTH_DATE": "2006-05-16",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "74206": {
+    "BIRTH_DATE": "1985-03-21",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53204": {
+    "BIRTH_DATE": "2002-10-21",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "51298": {
+    "BIRTH_DATE": "2002-11-18",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 98.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "63202": {
+    "BIRTH_DATE": "1994-03-07",
+    "HEIGHT_CM": 184.0,
+    "WEIGHT_KG": 86.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "52208": {
+    "BIRTH_DATE": "1999-07-05",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54305": {
+    "BIRTH_DATE": "2005-04-17",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 85.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65357": {
+    "BIRTH_DATE": "1996-08-29",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 88.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51302": {
+    "BIRTH_DATE": "2002-07-05",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 105.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "76267": {
+    "BIRTH_DATE": "1988-02-28",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 73.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53344": {
+    "BIRTH_DATE": "2004-07-15",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 91.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "68305": {
+    "BIRTH_DATE": "1997-04-04",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54444": {
+    "BIRTH_DATE": "1997-10-10",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 93.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50304": {
+    "BIRTH_DATE": "2001-02-16",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 79.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "69332": {
+    "BIRTH_DATE": "2000-08-30",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 95.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64340": {
+    "BIRTH_DATE": "1995-08-22",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "53312": {
+    "BIRTH_DATE": "2004-11-07",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 96.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "55326": {
+    "BIRTH_DATE": "1995-11-22",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 103.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "50167": {
+    "BIRTH_DATE": "2001-04-02",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "78756": {
+    "BIRTH_DATE": "1989-07-07",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55392": {
+    "BIRTH_DATE": "2006-11-27",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "64346": {
+    "BIRTH_DATE": "1995-09-30",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 94.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "64984": {
+    "BIRTH_DATE": "1995-10-07",
+    "HEIGHT_CM": 169.0,
+    "WEIGHT_KG": 73.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55397": {
+    "BIRTH_DATE": "2006-03-02",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "50357": {
+    "BIRTH_DATE": "2001-04-16",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "66838": {
+    "BIRTH_DATE": "1990-07-24",
+    "HEIGHT_CM": 186.0,
+    "WEIGHT_KG": 101.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "54344": {
+    "BIRTH_DATE": "2001-06-21",
+    "HEIGHT_CM": 173.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "74163": {
+    "BIRTH_DATE": "1985-08-26",
+    "HEIGHT_CM": 170.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": "좌",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52366": {
+    "BIRTH_DATE": "1990-12-07",
+    "HEIGHT_CM": 188.0,
+    "WEIGHT_KG": 108.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55339": {
+    "BIRTH_DATE": "2006-03-20",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 78.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "62332": {
+    "BIRTH_DATE": "1993-03-18",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 2
+  },
+  "78135": {
+    "BIRTH_DATE": "1989-06-07",
+    "HEIGHT_CM": 183.0,
+    "WEIGHT_KG": 87.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "62925": {
+    "BIRTH_DATE": "1993-10-19",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 89.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54394": {
+    "BIRTH_DATE": "2005-01-08",
+    "HEIGHT_CM": 175.0,
+    "WEIGHT_KG": 74.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "54307": {
+    "BIRTH_DATE": "2000-03-31",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 80.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "52305": {
+    "BIRTH_DATE": "1999-02-25",
+    "HEIGHT_CM": 178.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "75566": {
+    "BIRTH_DATE": "1986-10-21",
+    "HEIGHT_CM": 181.0,
+    "WEIGHT_KG": 82.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "51359": {
+    "BIRTH_DATE": "2002-05-10",
+    "HEIGHT_CM": 187.0,
+    "WEIGHT_KG": 83.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 8
+  },
+  "55393": {
+    "BIRTH_DATE": "2005-11-10",
+    "HEIGHT_CM": 180.0,
+    "WEIGHT_KG": 90.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55371": {
+    "BIRTH_DATE": "2005-11-04",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "65898": {
+    "BIRTH_DATE": "1996-02-09",
+    "HEIGHT_CM": 182.0,
+    "WEIGHT_KG": 97.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "좌",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "55370": {
+    "BIRTH_DATE": "2006-08-15",
+    "HEIGHT_CM": 177.0,
+    "WEIGHT_KG": 84.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53309": {
+    "BIRTH_DATE": "2000-08-17",
+    "HEIGHT_CM": 176.0,
+    "WEIGHT_KG": 76.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  },
+  "53302": {
+    "BIRTH_DATE": "2004-07-02",
+    "HEIGHT_CM": 185.0,
+    "WEIGHT_KG": 75.0,
+    "THROW_HAND": "우",
+    "BAT_HAND": "우",
+    "UNIFORM_NO": null,
+    "MAIN_POSITION_ID": 6
+  }
+}

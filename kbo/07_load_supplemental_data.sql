@@ -1,0 +1,1656 @@
+-- 2025 KBO supplemental master/history loader generated from kbo_2025_players_master.xlsx.
+-- Game results, existing batter/pitcher statistics, and SQL files 07/08 are not modified.
+-- Existing current team-history rows are preserved; only 211 closed history rows are inserted.
+-- Source player 55013 has zero height/weight, which violates CHECK (> 0); those values are stored as NULL.
+SET DEFINE OFF
+WHENEVER SQLERROR EXIT SQL.SQLCODE ROLLBACK
+
+PROMPT Loading missing position definitions...
+MERGE INTO KBO_POSITION T
+USING (
+    SELECT 1 AS POSITION_ID, '투수' AS POSITION_TYPE, '투수' AS POSITION_NAME FROM DUAL
+    UNION ALL
+    SELECT 2, '야수', '포수' FROM DUAL
+    UNION ALL
+    SELECT 3, '야수', '1루수' FROM DUAL
+    UNION ALL
+    SELECT 4, '야수', '2루수' FROM DUAL
+    UNION ALL
+    SELECT 5, '야수', '3루수' FROM DUAL
+    UNION ALL
+    SELECT 6, '야수', '유격수' FROM DUAL
+    UNION ALL
+    SELECT 7, '야수', '좌익수' FROM DUAL
+    UNION ALL
+    SELECT 8, '야수', '중견수' FROM DUAL
+    UNION ALL
+    SELECT 9, '야수', '우익수' FROM DUAL
+    UNION ALL
+    SELECT 10, '야수', '지명타자' FROM DUAL
+) S
+ON (T.POSITION_ID = S.POSITION_ID AND T.POSITION_TYPE = S.POSITION_TYPE AND T.POSITION_NAME = S.POSITION_NAME)
+WHEN NOT MATCHED THEN
+  INSERT (POSITION_ID, POSITION_TYPE, POSITION_NAME)
+  VALUES (S.POSITION_ID, S.POSITION_TYPE, S.POSITION_NAME);
+
+PROMPT Enriching player master placeholders from the workbook...
+MERGE INTO KBO_PLAYER T
+USING (
+    SELECT 50030 AS PLAYER_ID, 1 AS MAIN_POSITION_ID, '소형준' AS PLAYER_NAME, DATE '2001-09-16' AS BIRTH_DATE, 189 AS HEIGHT_CM, 92 AS WEIGHT_KG, '우' AS THROW_HAND, '우' AS BAT_HAND FROM DUAL
+    UNION ALL
+    SELECT 50036, 1, '이강준', DATE '2001-12-14', 180, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50054, 6, '천성호', DATE '1997-10-30', 183, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50066, 2, '강현우', DATE '2001-04-13', 180, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50092, 6, '윤준혁', DATE '2001-07-26', 186, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50106, 1, '유영찬', DATE '1997-03-07', 185, 90, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50108, 8, '함창건', DATE '2001-08-18', 176, 83, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50150, 8, '손호영', DATE '1994-08-23', 182, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50167, 8, '이주형', DATE '2001-04-02', 181, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50204, 6, '박지훈', DATE '2000-09-07', 183, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50206, 1, '최종인', DATE '2001-05-01', 185, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50208, 6, '오명진', DATE '2001-09-04', 179, 79, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50211, 1, '제환유', DATE '2000-09-30', 183, 76, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50304, 6, '김병휘', DATE '2001-02-16', 177, 79, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50357, 8, '박주홍', DATE '2001-04-16', 187, 87, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50430, 1, '홍원표', DATE '2001-03-27', 183, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50441, 1, '황동재', DATE '2001-11-03', 191, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50458, 8, '김지찬', DATE '2001-03-08', 163, 64, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50464, 1, '이승민', DATE '2000-08-26', 174, 79, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50500, 8, '황성빈', DATE '1997-12-19', 172, 76, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50556, 1, '최준용', DATE '2001-10-10', 185, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50596, 1, '홍민기', DATE '2001-07-20', 185, 85, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50600, 6, '홍종표', DATE '2000-05-02', 178, 72, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50604, 1, '유지성', DATE '2000-11-15', 189, 94, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50608, 8, '이인한', DATE '1998-12-24', 183, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50641, 1, '장재혁', DATE '2001-08-02', 180, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50650, 1, '최용준', DATE '2001-12-19', 192, 105, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50657, 6, '박민', DATE '2001-06-05', 184, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50662, 1, '정해영', DATE '2001-08-23', 189, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50704, 8, '임종찬', DATE '2001-09-28', 184, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50705, 1, '강재민', DATE '1997-04-03', 180, 89, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 50707, 8, '최인호', DATE '2000-01-30', 178, 82, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50709, 6, '박정현', DATE '2001-07-27', 183, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50711, 1, '김승일', DATE '2001-07-07', 183, 85, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 50812, 1, '박시후', DATE '2001-05-10', 182, 88, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50840, 6, '현원회', DATE '2001-07-08', 180, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50848, 1, '김성민', DATE '2001-04-30', 185, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50854, 8, '최지훈', DATE '1997-07-23', 178, 82, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50859, 1, '오원석', DATE '2001-04-23', 182, 80, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50868, 8, '류효승', DATE '1996-07-16', 190, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50901, 6, '안인산', DATE '2001-02-27', 181, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50902, 6, '김한별', DATE '2001-01-18', 177, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50903, 6, '한재환', DATE '2001-10-19', 177, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50904, 1, '이종준', DATE '2001-03-09', 191, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50906, 8, '박영빈', DATE '1997-07-16', 182, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 50992, 1, '김태경', DATE '2001-04-07', 188, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 50996, 8, '박시원', DATE '2001-05-30', 185, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51003, 6, '권동진', DATE '1998-09-12', 178, 83, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51005, 8, '김건형', DATE '1996-07-12', 182, 83, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51007, 8, '최성민', DATE '2002-07-05', 179, 84, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51013, 8, '유준규', DATE '2002-08-16', 176, 69, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51058, 1, '한차현', DATE '1998-11-30', 180, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51100, 6, '이영빈', DATE '2002-06-17', 182, 82, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51111, 1, '송승기', DATE '2002-04-10', 181, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51154, 1, '김진수', DATE '1998-08-31', 179, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51203, 6, '안재석', DATE '2002-02-15', 185, 75, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51264, 1, '최승용', DATE '2001-05-11', 190, 87, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51269, 8, '강현구', DATE '2002-06-16', 186, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51298, 6, '박성재', DATE '2002-11-18', 186, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51302, 6, '이주형', DATE '2002-07-05', 183, 105, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51344, 6, '김휘집', DATE '2002-01-01', 180, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51359, 8, '장재영', DATE '2002-05-10', 187, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51407, 6, '이창용', DATE '1999-06-03', 184, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51454, 1, '이승현', DATE '2002-05-19', 183, 102, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51460, 1, '이재희', DATE '2001-10-11', 187, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51516, 1, '김진욱', DATE '2002-07-05', 185, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51526, 1, '우강훈', DATE '2002-10-03', 183, 88, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 51528, 2, '손성빈', DATE '2002-01-14', 186, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51546, 1, '정우준', DATE '2000-03-17', 180, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51551, 6, '나승엽', DATE '2002-02-15', 190, 82, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51594, 1, '송재영', DATE '2002-06-20', 181, 84, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51648, 1, '이의리', DATE '2002-06-16', 185, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51715, 1, '김기중', DATE '2002-11-16', 186, 96, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51762, 2, '장규현', DATE '2002-06-28', 183, 96, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51865, 2, '조형우', DATE '2002-04-04', 187, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51867, 1, '김건우', DATE '2002-07-12', 186, 88, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 51868, 6, '고명준', DATE '2002-07-08', 185, 94, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51897, 1, '조병현', DATE '2002-05-08', 182, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51903, 2, '김정호', DATE '1998-07-13', 172, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51907, 6, '김주원', DATE '2002-07-30', 185, 83, '우', '양' FROM DUAL
+    UNION ALL
+    SELECT 51994, 1, '한재승', DATE '2001-11-21', 180, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 51996, 6, '오태양', DATE '2002-04-25', 180, 78, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52001, 8, '안현민', DATE '2003-08-22', 183, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52002, 8, '김병준', DATE '2003-07-03', 175, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52060, 1, '박영현', DATE '2003-10-11', 183, 91, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52103, 8, '최원영', DATE '2003-07-18', 174, 76, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52105, 2, '김성우', DATE '2003-11-15', 180, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52121, 6, '문정빈', DATE '2003-08-15', 186, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52154, 2, '이주헌', DATE '2003-03-04', 185, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52202, 1, '윤태호', DATE '2003-10-10', 190, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52204, 1, '이병헌', DATE '2003-06-04', 183, 95, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52206, 1, '최지강', DATE '2001-07-23', 180, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52208, 8, '천현재', DATE '1999-07-05', 183, 90, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52267, 6, '김동준', DATE '2002-09-04', 193, 100, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52305, 8, '박수종', DATE '1999-02-25', 178, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52330, 1, '주승우', DATE '2000-01-30', 180, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52366, 8, '푸이그', DATE '1990-12-07', 188, 108, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52395, 1, '윤석원', DATE '2003-07-04', 185, 81, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52415, 6, '이재현', DATE '2003-02-04', 180, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52424, 8, '김재혁', DATE '1999-12-26', 182, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52430, 6, '김영웅', DATE '2003-08-24', 183, 81, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52504, 8, '김동혁', DATE '2000-09-15', 177, 77, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52516, 8, '조세진', DATE '2003-11-21', 181, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52528, 1, '반즈', DATE '1995-10-01', 189, 91, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52530, 1, '이민석', DATE '2003-12-10', 189, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52568, 6, '한태양', DATE '2003-09-15', 181, 76, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52591, 8, '윤동희', DATE '2003-09-18', 187, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52605, 6, '김도영', DATE '2003-10-02', 183, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52639, 1, '최지민', DATE '2003-09-10', 185, 100, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52641, 1, '황동하', DATE '2002-07-30', 183, 96, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52667, 6, '윤도현', DATE '2003-05-07', 181, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52701, 1, '문동주', DATE '2003-12-23', 188, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52704, 8, '이상혁', DATE '2001-09-14', 174, 65, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52731, 1, '박준영', DATE '2003-03-02', 190, 103, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52764, 2, '허인서', DATE '2003-07-11', 182, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52769, 8, '권광민', DATE '1997-12-12', 189, 102, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52803, 6, '김태윤', DATE '2003-02-28', 170, 65, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52804, 6, '석정우', DATE '1999-01-20', 180, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52807, 8, '임근우', DATE '1999-07-22', 180, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52809, 1, '전영준', DATE '2002-04-16', 190, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52902, 1, '임지민', DATE '2003-10-11', 185, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52903, 1, '조민석', DATE '1998-12-21', 180, 81, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 52992, 1, '이준혁', DATE '2003-06-30', 184, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 52995, 1, '김녹원', DATE '2003-05-17', 182, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53006, 1, '강건', DATE '2004-07-12', 183, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53123, 6, '오스틴', DATE '1993-10-14', 183, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53139, 1, '박명근', DATE '2004-03-27', 174, 75, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 53164, 1, '김동규', DATE '2004-07-09', 194, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53204, 2, '박민준', DATE '2002-10-21', 183, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53259, 1, '최준호', DATE '2004-06-03', 188, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53262, 1, '김유성', DATE '2002-01-01', 190, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53301, 1, '박윤성', DATE '2004-02-08', 183, 96, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53302, 6, '이승원', DATE '2004-07-02', 185, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53309, 6, '서유신', DATE '2000-08-17', 176, 76, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53312, 2, '김건희', DATE '2004-11-07', 186, 96, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53344, 2, '김동헌', DATE '2004-07-15', 182, 91, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53375, 1, '후라도', DATE '1996-01-30', 188, 109, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53411, 2, '박진우', DATE '2003-10-14', 176, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53455, 1, '이호성', DATE '2004-08-14', 184, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53554, 8, '김민석', DATE '2004-05-09', 185, 83, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 53609, 1, '곽도규', DATE '2004-04-12', 185, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 53613, 1, '윤영철', DATE '2004-04-20', 187, 87, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 53615, 1, '이도현', DATE '2005-01-07', 188, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53659, 8, '정해원', DATE '2004-05-21', 185, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53754, 1, '김서현', DATE '2004-05-31', 188, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53764, 8, '문현빈', DATE '2004-04-20', 174, 82, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 53827, 8, '에레디아', DATE '1991-01-31', 178, 88, '좌', '우' FROM DUAL
+    UNION ALL
+    SELECT 53892, 1, '이로운', DATE '2004-09-11', 185, 105, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53898, 1, '송영진', DATE '2004-05-28', 185, 90, '우', '양' FROM DUAL
+    UNION ALL
+    SELECT 53919, 1, '신영우', DATE '2004-04-21', 182, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53973, 1, '목지훈', DATE '2004-05-11', 181, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 53992, 8, '박한결', DATE '2004-04-26', 181, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54063, 1, '원상현', DATE '2004-10-16', 183, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54097, 2, '김민석', DATE '2005-07-22', 181, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54119, 1, '에르난데스', DATE '1995-05-03', 185, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54156, 6, '손용준', DATE '2000-02-15', 178, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54166, 8, '김현종', DATE '2004-08-04', 186, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54205, 6, '여동건', DATE '2005-08-04', 175, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54214, 8, '전다민', DATE '2001-08-21', 177, 75, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54219, 2, '류현준', DATE '2005-03-25', 182, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54236, 6, '임종성', DATE '2005-03-03', 183, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54263, 1, '김택연', DATE '2005-06-03', 181, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54305, 6, '이재상', DATE '2005-04-17', 183, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54307, 8, '원성준', DATE '2000-03-31', 181, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54319, 1, '김윤하', DATE '2005-03-07', 185, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54344, 6, '고영우', DATE '2001-06-21', 173, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54354, 1, '헤이수스', DATE '1996-12-10', 192, 104, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54362, 1, '전준표', DATE '2005-05-07', 186, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54363, 1, '손현기', DATE '2005-10-22', 188, 88, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54368, 1, '김연주', DATE '2004-02-27', 175, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54394, 6, '송지후', DATE '2005-01-08', 175, 74, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54400, 6, '디아즈', DATE '1996-11-19', 188, 105, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54401, 1, '김대호', DATE '2001-10-15', 185, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54404, 1, '육선엽', DATE '2005-07-13', 190, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54408, 6, '양도근', DATE '2003-02-06', 173, 72, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54443, 1, '레예스', DATE '1996-11-02', 198, 113, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54444, 8, '카디네스', DATE '1997-10-10', 185, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54460, 6, '김호진', DATE '2005-07-16', 183, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54467, 1, '정민성', DATE '2005-05-09', 184, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54503, 1, '박준우', DATE '2005-05-27', 190, 94, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54506, 2, '강승구', DATE '2003-10-19', 180, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54529, 8, '레이예스', DATE '1994-10-05', 196, 87, '우', '양' FROM DUAL
+    UNION ALL
+    SELECT 54537, 1, '정현수', DATE '2001-05-10', 180, 84, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54567, 6, '강성우', DATE '2005-04-12', 182, 77, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54598, 6, '이호준', DATE '2004-03-20', 172, 72, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54608, 1, '김민재', DATE '2003-07-08', 188, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54610, 1, '성영탁', DATE '2004-07-28', 180, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54640, 1, '네일', DATE '1993-02-08', 193, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54645, 1, '김민주', DATE '2002-09-08', 182, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54702, 1, '원종혁', DATE '2005-08-27', 184, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54729, 1, '황준서', DATE '2005-08-22', 185, 78, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54755, 1, '와이스', DATE '1996-12-10', 193, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54768, 1, '조동욱', DATE '2004-11-02', 190, 82, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54795, 6, '황영묵', DATE '1999-10-16', 177, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54802, 1, '박기호', DATE '2005-07-26', 184, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54803, 1, '최현석', DATE '2003-10-16', 185, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54805, 8, '박지환', DATE '2005-07-12', 183, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54806, 8, '이승민', DATE '2005-01-06', 187, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54812, 6, '정준재', DATE '2003-01-03', 165, 68, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54815, 8, '정현승', DATE '2001-10-24', 180, 80, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54833, 1, '앤더슨', DATE '1994-03-22', 194, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54900, 1, '임상현', DATE '2005-07-16', 184, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54903, 1, '최우석', DATE '2005-03-31', 190, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54904, 1, '손주환', DATE '2002-01-05', 177, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54908, 8, '고승완', DATE '2001-03-15', 178, 81, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 54913, 1, '김민규', DATE '2001-09-07', 183, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 54944, 6, '데이비슨', DATE '1991-03-26', 190, 104, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55005, 6, '오서진', DATE '2006-02-22', 188, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55013, 8, '스티븐슨', DATE '1994-06-01', NULL, NULL, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55032, 1, '패트릭', DATE '1995-06-10', 196, 96, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55040, 1, '김동현', DATE '2006-01-21', 193, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55043, 1, '김재원', DATE '2006-08-21', 190, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55046, 1, '박건우', DATE '2006-11-28', 182, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55121, 1, '박시원', DATE '2006-04-12', 193, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55122, 1, '김종운', DATE '2006-09-11', 186, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55130, 1, '톨허스트', DATE '1999-09-13', 193, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55138, 1, '코엔 윈', DATE '1999-01-25', 193, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55146, 1, '치리노스', DATE '1993-12-26', 188, 102, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55164, 8, '박관우', DATE '2006-03-22', 174, 82, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55167, 1, '김영우', DATE '2005-01-14', 185, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55208, 8, '케이브', DATE '1992-12-04', 183, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55215, 1, '양재훈', DATE '2003-05-01', 186, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55216, 2, '김성재', DATE '2006-05-16', 182, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55221, 1, '김한중', DATE '2004-11-03', 183, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55224, 6, '이선우', DATE '2006-04-04', 182, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55226, 6, '김준상', DATE '2004-08-02', 184, 75, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55239, 1, '잭로그', DATE '1996-04-23', 183, 84, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55252, 6, '박준순', DATE '2006-07-13', 180, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55257, 1, '콜어빈', DATE '1994-01-31', 193, 102, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55267, 1, '홍민규', DATE '2006-09-11', 183, 87, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55268, 1, '최민석', DATE '2006-07-02', 188, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55300, 1, '손힘찬', DATE '2002-07-17', 191, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55301, 1, '이준우', DATE '2001-03-02', 183, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55313, 1, '정현우', DATE '2006-04-13', 181, 91, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55322, 1, '로젠버그', DATE '1995-07-09', 186, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55326, 8, '스톤', DATE '1995-11-22', 185, 103, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55339, 6, '염승원', DATE '2006-03-20', 180, 78, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55342, 1, '메르세데스', DATE '1994-03-08', 188, 82, '좌', '양' FROM DUAL
+    UNION ALL
+    SELECT 55348, 1, '웰스', DATE '1997-02-27', 185, 83, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55359, 1, '김서준', DATE '2006-12-22', 187, 83, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55370, 6, '양현종', DATE '2006-08-15', 177, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55371, 6, '권혁빈', DATE '2005-11-04', 185, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55377, 1, '정세영', DATE '2006-09-23', 177, 82, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55382, 1, '임진묵', DATE '2006-04-23', 181, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55392, 6, '어준서', DATE '2006-11-27', 183, 87, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55393, 6, '여동욱', DATE '2005-11-10', 180, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55394, 1, '박정훈', DATE '2006-03-23', 192, 103, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55396, 1, '윤현', DATE '2006-10-20', 187, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55397, 6, '전태현', DATE '2006-03-02', 180, 82, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55435, 6, '차승준', DATE '2006-11-20', 181, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55438, 6, '심재훈', DATE '2006-03-03', 180, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55440, 8, '함수호', DATE '2006-03-10', 181, 88, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55455, 1, '배찬승', DATE '2006-01-01', 180, 85, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55460, 1, '가라비토', DATE '1995-08-19', 183, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55503, 1, '이영재', DATE '2006-10-20', 180, 71, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55506, 8, '한승현', DATE '2006-10-29', 183, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55509, 2, '박건우', DATE '2003-02-01', 183, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55511, 6, '이태경', DATE '2002-11-24', 176, 77, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55526, 1, '벨라스케즈', DATE '1992-06-07', 190, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55530, 6, '박찬형', DATE '2002-10-17', 175, 78, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55532, 1, '감보아', DATE '1997-01-17', 185, 92, '좌', '양' FROM DUAL
+    UNION ALL
+    SELECT 55536, 1, '데이비슨', DATE '1996-03-25', 188, 97, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55563, 2, '박재엽', DATE '2006-01-23', 184, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55566, 1, '김태현', DATE '2005-11-16', 185, 87, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55568, 1, '박세현', DATE '2006-01-21', 183, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55610, 1, '김태형', DATE '2006-12-15', 184, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55632, 1, '이성원', DATE '2006-05-18', 184, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55633, 1, '올러', DATE '1994-10-17', 193, 102, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55636, 8, '박재현', DATE '2006-12-08', 180, 73, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55637, 8, '박헌', DATE '2006-01-05', 185, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55645, 6, '위즈덤', DATE '1991-08-27', 188, 99, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55646, 1, '김정엽', DATE '2006-04-18', 185, 96, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55663, 1, '이호민', DATE '2006-08-26', 182, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55703, 8, '리베라토', DATE '1995-12-18', 185, 79, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55710, 8, '이민재', DATE '2004-03-07', 184, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55712, 6, '이승현', DATE '2002-07-23', 172, 77, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55730, 1, '폰세', DATE '1994-04-25', 198, 115, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55734, 8, '플로리얼', DATE '1997-11-25', 185, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55743, 1, '정우주', DATE '2006-11-07', 184, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55764, 1, '권민규', DATE '2006-05-13', 188, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55832, 2, '이율예', DATE '2006-11-21', 183, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55844, 8, '맥브룸', DATE '1992-04-09', 190, 99, '좌', '우' FROM DUAL
+    UNION ALL
+    SELECT 55855, 1, '화이트', DATE '1994-12-28', 190, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55860, 1, '신지환', DATE '2006-04-17', 180, 81, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55897, 6, '홍대인', DATE '2001-11-23', 174, 76, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55903, 1, '라일리', DATE '1996-07-09', 190, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 55912, 1, '로건', DATE '1997-05-23', 186, 105, '좌', '우' FROM DUAL
+    UNION ALL
+    SELECT 55926, 6, '정현창', DATE '2006-07-14', 177, 70, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 55995, 1, '김태훈', DATE '2006-10-26', 188, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 60146, 1, '이승현', DATE '1991-11-20', 181, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 60337, 1, '김대유', DATE '1991-05-08', 187, 92, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 60523, 6, '정훈', DATE '1987-07-18', 180, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 60558, 8, '오태곤', DATE '1991-11-18', 186, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 60559, 1, '박시영', DATE '1989-03-10', 181, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 60768, 1, '이태양', DATE '1990-07-03', 192, 97, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 60841, 1, '박종훈', DATE '1991-08-13', 186, 90, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 61101, 1, '임찬규', DATE '1992-11-20', 185, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 61102, 2, '유강남', DATE '1992-07-15', 182, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 61145, 1, '이우찬', DATE '1992-08-04', 185, 97, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 61268, 1, '양현', DATE '1992-08-23', 189, 104, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 61353, 8, '고종욱', DATE '1989-01-11', 184, 83, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 61365, 1, '김대우', DATE '1988-11-21', 183, 85, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 61404, 8, '김헌곤', DATE '1988-11-09', 174, 81, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 61643, 1, '홍건희', DATE '1992-09-29', 187, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 61666, 1, '한승혁', DATE '1993-01-03', 185, 100, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 61895, 1, '서진용', DATE '1992-10-02', 184, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 62146, 1, '최성훈', DATE '1989-10-11', 178, 75, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62234, 6, '류지혁', DATE '1994-01-13', 181, 75, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62244, 2, '박세혁', DATE '1990-01-09', 181, 86, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62332, 2, '김재현', DATE '1993-03-18', 178, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 62360, 1, '김태훈', DATE '1992-03-02', 187, 101, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 62363, 1, '한현희', DATE '1993-06-25', 182, 98, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 62404, 8, '구자욱', DATE '1993-02-12', 189, 75, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62415, 8, '박해민', DATE '1990-02-24', 180, 75, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62528, 1, '김원중', DATE '1993-06-14', 192, 96, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62558, 2, '김준태', DATE '1994-07-31', 175, 91, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62700, 6, '하주석', DATE '1994-02-25', 185, 92, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62754, 1, '임기영', DATE '1993-04-16', 184, 86, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 62802, 6, '박승욱', DATE '1992-12-04', 184, 83, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62869, 1, '문승원', DATE '1989-11-28', 180, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 62884, 6, '최항', DATE '1994-01-03', 183, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62895, 8, '한유섬', DATE '1989-08-09', 190, 105, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62907, 6, '박민우', DATE '1993-02-06', 185, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62925, 6, '강진성', DATE '1993-10-19', 176, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 62931, 6, '노진혁', DATE '1989-07-15', 184, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62934, 8, '김성욱', DATE '1993-05-01', 181, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 62947, 8, '나성범', DATE '1989-10-03', 183, 100, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 62951, 1, '이형범', DATE '1994-02-27', 181, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63123, 6, '강승호', DATE '1994-02-09', 178, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63145, 1, '배재준', DATE '1994-11-24', 188, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63202, 2, '장승현', DATE '1994-03-07', 184, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63248, 1, '함덕주', DATE '1995-01-13', 181, 78, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 63257, 8, '김인태', DATE '1994-07-03', 178, 78, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 63260, 8, '이우성', DATE '1994-07-17', 182, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63342, 1, '조상우', DATE '1994-09-04', 186, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63492, 1, '이재익', DATE '1994-03-18', 180, 76, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 63512, 1, '박진형', DATE '1994-06-10', 181, 77, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63543, 1, '구승민', DATE '1990-06-12', 182, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63722, 2, '한승택', DATE '1994-06-21', 174, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63765, 1, '김종수', DATE '1994-06-03', 180, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63950, 1, '장현식', DATE '1995-02-24', 181, 91, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 63959, 1, '임정호', DATE '1990-04-16', 188, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 63960, 1, '이상민', DATE '1990-11-04', 180, 85, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 63963, 8, '권희동', DATE '1990-12-30', 177, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64001, 1, '고영표', DATE '1991-09-16', 187, 88, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 64004, 8, '김민혁', DATE '1995-11-21', 181, 71, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 64006, 6, '심우준', DATE '1995-04-28', 183, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64007, 6, '문상철', DATE '1991-04-06', 184, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64012, 8, '송민섭', DATE '1991-08-02', 177, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64017, 1, '심재민', DATE '1994-02-18', 182, 92, '좌', '우' FROM DUAL
+    UNION ALL
+    SELECT 64021, 1, '박세웅', DATE '1995-11-30', 182, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64022, 2, '안중열', DATE '1995-09-01', 176, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64101, 8, '한석현', DATE '1994-05-17', 181, 73, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 64115, 6, '장준원', DATE '1995-11-21', 183, 77, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64153, 6, '양석환', DATE '1991-07-15', 185, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64166, 8, '배정대', DATE '1995-06-12', 185, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64340, 8, '임지열', DATE '1995-08-22', 180, 94, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64346, 8, '임병욱', DATE '1995-09-30', 187, 94, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 64350, 1, '하영민', DATE '1995-05-07', 183, 74, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64468, 6, '박계범', DATE '1996-01-11', 177, 84, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64504, 6, '오윤석', DATE '1992-02-24', 180, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64560, 8, '이창진', DATE '1991-03-04', 173, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64580, 1, '김재열', DATE '1996-01-02', 183, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64596, 1, '김유영', DATE '1994-05-02', 180, 83, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 64646, 6, '박찬호', DATE '1995-06-05', 178, 72, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 64768, 1, '조이현', DATE '1995-06-27', 185, 95, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 64984, 6, '김태진', DATE '1995-10-07', 169, 73, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 64995, 1, '배재환', DATE '1995-02-24', 186, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65040, 8, '김태훈', DATE '1996-03-31', 177, 78, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65048, 1, '김민수', DATE '1992-07-24', 188, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65056, 1, '엄상백', DATE '1996-10-04', 187, 72, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 65060, 1, '주권', DATE '1995-05-31', 181, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65062, 1, '김재윤', DATE '1990-09-16', 185, 91, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65109, 1, '백승현', DATE '1995-05-26', 183, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65117, 1, '이상규', DATE '1996-10-20', 185, 77, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65132, 2, '김재성', DATE '1996-10-30', 185, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65207, 6, '신민재', DATE '1996-01-21', 171, 67, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65269, 6, '김민혁', DATE '1996-05-03', 188, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65320, 1, '최원태', DATE '1997-01-07', 184, 104, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65343, 1, '김택형', DATE '1996-10-10', 185, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65357, 6, '송성문', DATE '1996-08-29', 183, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65411, 1, '김주온', DATE '1996-12-08', 187, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65464, 6, '최정용', DATE '1996-10-24', 179, 84, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65516, 1, '배제성', DATE '1996-09-29', 189, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65522, 1, '김강현', DATE '1995-02-27', 177, 84, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65586, 6, '전병우', DATE '1992-10-24', 182, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65610, 6, '황대인', DATE '1996-02-10', 178, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65639, 1, '박정수', DATE '1996-01-29', 178, 74, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 65653, 8, '김호령', DATE '1992-04-30', 178, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65665, 1, '이준영', DATE '1992-08-10', 177, 85, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65703, 6, '이도윤', DATE '1996-10-07', 175, 79, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65707, 1, '주현상', DATE '1992-08-10', 177, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 65769, 1, '김범수', DATE '1995-10-03', 181, 92, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65898, 6, '김웅빈', DATE '1996-02-09', 182, 97, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65905, 8, '최승민', DATE '1996-07-01', 181, 73, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65933, 1, '구창모', DATE '1997-02-17', 183, 85, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 65949, 1, '류진욱', DATE '1996-10-10', 189, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66018, 1, '김선기', DATE '1991-09-01', 187, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66108, 8, '홍창기', DATE '1993-11-21', 189, 94, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66112, 2, '김기연', DATE '1997-09-07', 178, 106, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66162, 8, '김주성', DATE '1998-01-30', 180, 81, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66209, 8, '조수행', DATE '1993-08-30', 178, 73, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66233, 8, '홍성호', DATE '1997-07-15', 187, 98, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66291, 1, '이영하', DATE '1997-11-01', 192, 91, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66354, 2, '주효상', DATE '1997-11-11', 183, 95, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66406, 6, '안주형', DATE '1993-08-14', 176, 68, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66409, 8, '이성규', DATE '1993-08-03', 178, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66451, 1, '최충연', DATE '1997-03-05', 190, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66606, 8, '최원준', DATE '1997-03-23', 178, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66609, 1, '전상현', DATE '1996-04-18', 180, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66614, 6, '김규성', DATE '1997-03-08', 185, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66657, 8, '이진영', DATE '1997-07-21', 183, 89, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66662, 2, '신범수', DATE '1998-01-25', 177, 83, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66704, 8, '김태연', DATE '1997-06-10', 178, 96, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66706, 8, '장진혁', DATE '1993-09-30', 184, 90, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66715, 6, '김인환', DATE '1994-01-28', 186, 100, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66838, 8, '김동엽', DATE '1990-07-24', 186, 101, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66858, 1, '정동윤', DATE '1997-10-22', 193, 103, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66864, 6, '안상현', DATE '1997-01-27', 178, 74, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66917, 6, '김찬형', DATE '1997-12-29', 182, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66920, 1, '최성영', DATE '1997-04-28', 180, 85, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 66928, 6, '박준영', DATE '1997-08-05', 180, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 66965, 6, '도태훈', DATE '1993-03-18', 184, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67005, 8, '홍현빈', DATE '1997-08-29', 174, 70, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67006, 8, '안치영', DATE '1998-05-29', 176, 72, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67025, 8, '로하스', DATE '1990-05-24', 189, 102, '우', '양' FROM DUAL
+    UNION ALL
+    SELECT 67048, 1, '이정현', DATE '1997-12-05', 188, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67116, 1, '오석주', DATE '1998-04-14', 180, 74, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67143, 1, '손주영', DATE '1998-12-02', 191, 95, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67207, 6, '이유찬', DATE '1998-08-05', 175, 68, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67246, 1, '김명신', DATE '1993-11-29', 178, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67263, 1, '최원준', DATE '1994-12-21', 182, 91, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 67266, 1, '박치국', DATE '1998-03-10', 177, 78, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 67365, 1, '양지율', DATE '1998-12-16', 185, 103, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67419, 1, '문용익', DATE '1995-02-04', 178, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67449, 8, '김성윤', DATE '1999-02-02', 163, 62, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67504, 6, '김민수', DATE '1998-03-18', 184, 97, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67539, 1, '나균안', DATE '1998-03-16', 186, 109, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67588, 1, '윤성빈', DATE '1999-02-26', 197, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67609, 8, '박정우', DATE '1998-02-01', 175, 68, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67610, 8, '김석환', DATE '1999-02-28', 187, 97, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67640, 1, '유승철', DATE '1998-03-02', 184, 87, '우', '양' FROM DUAL
+    UNION ALL
+    SELECT 67644, 8, '이정훈', DATE '1994-12-07', 185, 90, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67703, 1, '박상원', DATE '1994-09-09', 187, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67807, 8, '이정범', DATE '1998-04-10', 178, 88, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67828, 1, '김성민', DATE '1994-04-26', 181, 90, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67893, 6, '박성한', DATE '1998-03-30', 180, 77, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67900, 6, '김수윤', DATE '1998-07-16', 180, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67905, 8, '천재환', DATE '1994-04-01', 181, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67954, 1, '김진호', DATE '1998-06-07', 183, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 67956, 1, '김태현', DATE '1998-03-21', 188, 95, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 67962, 1, '소이현', DATE '1999-02-09', 185, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68043, 1, '김민', DATE '1999-04-14', 185, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68050, 6, '강백호', DATE '1999-07-29', 184, 98, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68089, 2, '조대현', DATE '1999-08-06', 183, 81, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68092, 1, '한두솔', DATE '1997-01-15', 177, 86, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68110, 8, '송찬의', DATE '1999-02-20', 182, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68119, 8, '문성주', DATE '1997-02-20', 175, 78, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68159, 1, '성동현', DATE '1999-05-18', 189, 108, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68200, 1, '김민규', DATE '1999-05-07', 183, 90, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68205, 6, '전민재', DATE '1999-06-30', 181, 73, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68220, 1, '곽빈', DATE '1999-05-28', 187, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68242, 1, '정철원', DATE '1999-03-27', 192, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68249, 1, '박신지', DATE '1999-07-16', 185, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68269, 1, '김호준', DATE '1998-05-17', 180, 82, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68305, 8, '변상권', DATE '1997-04-04', 180, 84, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68362, 8, '추재현', DATE '1999-02-22', 178, 85, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68415, 1, '양창섭', DATE '1999-09-22', 182, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68419, 1, '최채흥', DATE '1995-01-22', 186, 97, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68463, 8, '윤정빈', DATE '1999-06-24', 182, 93, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68504, 6, '이호연', DATE '1995-06-03', 177, 87, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68507, 8, '장두성', DATE '1999-09-16', 176, 75, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68518, 2, '정보근', DATE '1999-08-31', 175, 94, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68556, 1, '정성종', DATE '1995-11-16', 181, 93, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68619, 1, '윤중현', DATE '1995-04-25', 180, 84, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 68639, 1, '하준영', DATE '1999-09-06', 182, 79, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68646, 2, '한준수', DATE '1999-02-13', 184, 95, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68700, 8, '이원석', DATE '1999-03-31', 177, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68805, 8, '최상민', DATE '1999-08-20', 178, 75, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68830, 1, '김정우', DATE '1999-05-15', 183, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68856, 1, '최민준', DATE '1999-06-11', 178, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68868, 8, '최준우', DATE '1999-03-25', 175, 78, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68896, 1, '이채호', DATE '1998-11-23', 185, 85, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 68900, 1, '김영규', DATE '2000-02-10', 188, 86, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68902, 1, '신민혁', DATE '1999-02-04', 184, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68904, 6, '오영수', DATE '2000-01-30', 178, 93, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 68912, 2, '김형준', DATE '1999-11-02', 187, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 68928, 1, '김시훈', DATE '1999-02-24', 188, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69032, 1, '쿠에바스', DATE '1990-10-14', 188, 98, '우', '양' FROM DUAL
+    UNION ALL
+    SELECT 69041, 1, '손동현', DATE '2001-01-23', 183, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69045, 1, '알칸타라', DATE '1992-12-04', 193, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69047, 1, '전용주', DATE '2000-02-12', 188, 87, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69054, 1, '이상동', DATE '1995-11-24', 181, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69056, 6, '박민석', DATE '2000-04-13', 178, 70, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69064, 6, '강민성', DATE '1999-12-08', 180, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69100, 6, '구본혁', DATE '1997-01-11', 177, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69102, 6, '문보경', DATE '2000-07-19', 182, 88, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69108, 1, '이지강', DATE '1999-07-02', 183, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69113, 1, '임준형', DATE '2000-11-16', 180, 82, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69134, 1, '이정용', DATE '1996-03-26', 186, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69159, 1, '정우영', DATE '1999-08-19', 193, 99, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 69203, 8, '송승환', DATE '2000-10-28', 183, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69205, 1, '이교훈', DATE '2000-05-29', 181, 83, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69207, 8, '김태근', DATE '1996-08-10', 175, 74, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69213, 1, '윤산흠', DATE '1999-05-15', 178, 74, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69238, 8, '김대한', DATE '2000-12-06', 185, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69328, 1, '박주성', DATE '2000-11-09', 181, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69332, 8, '주성원', DATE '2000-08-30', 182, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69360, 1, '조영건', DATE '1999-02-04', 180, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69403, 6, '양우현', DATE '2000-04-13', 175, 82, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69416, 6, '이해승', DATE '2000-08-01', 180, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69418, 8, '박승규', DATE '2000-09-02', 178, 78, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69428, 2, '이병헌', DATE '1999-10-26', 180, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69442, 2, '김도환', DATE '2000-04-14', 178, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69446, 1, '원태인', DATE '2000-04-06', 183, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69508, 8, '신윤후', DATE '1996-01-05', 177, 77, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69516, 1, '김현수', DATE '2000-07-10', 185, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69517, 6, '고승민', DATE '2000-08-11', 189, 92, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69594, 1, '박진', DATE '1999-04-02', 182, 106, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69620, 1, '김기훈', DATE '2000-01-03', 184, 93, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69636, 6, '오선우', DATE '1996-12-13', 186, 95, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69643, 1, '홍원빈', DATE '2000-10-16', 195, 101, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69727, 6, '변우혁', DATE '2000-03-18', 185, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69737, 6, '노시환', DATE '2000-12-03', 185, 105, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69745, 1, '김도현', DATE '2000-09-15', 183, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69766, 8, '유로결', DATE '2000-05-30', 186, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69804, 8, '채현우', DATE '1995-11-21', 182, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69813, 8, '하재훈', DATE '1990-10-29', 182, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69825, 8, '김창평', DATE '2000-06-14', 185, 85, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69969, 1, '전사민', DATE '1999-07-06', 194, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69980, 8, '김범준', DATE '2000-04-20', 183, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 69992, 6, '최정원', DATE '2000-06-24', 176, 70, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 69995, 6, '서호철', DATE '1996-10-16', 179, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 71837, 8, '김강민', DATE '1982-09-13', 182, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 72443, 8, '최형우', DATE '1983-12-16', 180, 106, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 72523, 1, '고효준', DATE '1983-02-08', 179, 81, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 73113, 10, '박경수', DATE '1984-03-31', 178, 80, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 73117, 1, '우규민', DATE '1985-01-21', 184, 75, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 73211, 1, '노경은', DATE '1984-03-11', 187, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 73801, 1, '송은범', DATE '1984-03-17', 182, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 74163, 8, '이용규', DATE '1985-08-26', 170, 74, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 74206, 6, '김재호', DATE '1985-03-21', 181, 75, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 74540, 2, '강민호', DATE '1985-08-18', 185, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 75125, 10, '박병호', DATE '1986-07-10', 185, 107, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 75421, 1, '오승환', DATE '1982-07-15', 178, 93, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 75566, 6, '이원석', DATE '1986-10-21', 181, 82, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 75847, 6, '최정', DATE '1987-02-28', 180, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 75867, 1, '김진성', DATE '1985-03-07', 186, 90, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 76118, 1, '원종현', DATE '1987-07-31', 182, 88, NULL, NULL FROM DUAL
+    UNION ALL
+    SELECT 76225, 1, '김건국', DATE '1988-02-02', 183, 86, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 76232, 2, '양의지', DATE '1987-06-05', 180, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 76267, 6, '최주환', DATE '1988-02-28', 177, 73, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 76290, 8, '김현수', DATE '1988-01-12', 188, 105, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 76313, 6, '황재균', DATE '1987-07-28', 183, 96, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 76430, 1, '김상수', DATE '1988-01-02', 180, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 76715, 1, '류현진', DATE '1987-03-25', 190, 113, '좌', '우' FROM DUAL
+    UNION ALL
+    SELECT 76802, 6, '김성현', DATE '1987-03-09', 172, 72, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 76812, 2, '이재원', DATE '1988-02-24', 185, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 77211, 1, '이용찬', DATE '1989-01-02', 185, 85, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 77263, 1, '김강률', DATE '1988-08-28', 187, 95, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 77446, 1, '백정현', DATE '1987-07-13', 184, 80, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 77532, 8, '손아섭', DATE '1988-03-18', 174, 84, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 77564, 6, '김민성', DATE '1988-12-17', 181, 94, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 77637, 1, '양현종', DATE '1988-03-01', 183, 91, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 77829, 1, '김광현', DATE '1988-07-22', 188, 88, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 78122, 2, '김태군', DATE '1989-12-30', 182, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 78135, 8, '이형종', DATE '1989-06-07', 183, 87, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 78168, 6, '서건창', DATE '1989-08-22', 176, 84, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 78224, 8, '김재환', DATE '1988-09-22', 184, 98, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 78288, 2, '최재훈', DATE '1989-08-27', 178, 94, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 78352, 1, '임창민', DATE '1985-08-25', 183, 94, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 78513, 8, '전준우', DATE '1986-02-25', 184, 98, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 78548, 2, '장성우', DATE '1990-01-17', 187, 100, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 78603, 6, '김선빈', DATE '1989-12-18', 165, 77, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 78756, 6, '오선진', DATE '1989-07-07', 178, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79109, 6, '오지환', DATE '1990-03-12', 185, 80, '우', '좌' FROM DUAL
+    UNION ALL
+    SELECT 79140, 1, '최동환', DATE '1989-09-19', 184, 83, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79192, 6, '채은성', DATE '1990-02-06', 186, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79215, 8, '박건우', DATE '1990-09-08', 184, 80, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79231, 8, '정수빈', DATE '1990-10-07', 175, 70, '좌', '좌' FROM DUAL
+    UNION ALL
+    SELECT 79240, 6, '허경민', DATE '1990-08-26', 176, 69, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79365, 2, '박동원', DATE '1990-04-07', 178, 92, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79402, 6, '김상수', DATE '1990-03-23', 175, 68, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79456, 2, '이지영', DATE '1986-02-27', 177, 88, '우', '우' FROM DUAL
+    UNION ALL
+    SELECT 79608, 6, '안치홍', DATE '1990-07-02', 178, 97, '우', '우' FROM DUAL
+) S
+ON (T.PLAYER_ID = S.PLAYER_ID AND T.PLAYER_NAME = S.PLAYER_NAME)
+WHEN MATCHED THEN UPDATE SET
+  T.MAIN_POSITION_ID = CASE WHEN T.MAIN_POSITION_ID IN (1, 10) THEN S.MAIN_POSITION_ID ELSE T.MAIN_POSITION_ID END,
+  T.BIRTH_DATE = CASE WHEN T.BIRTH_DATE = DATE '1995-01-01' THEN S.BIRTH_DATE ELSE T.BIRTH_DATE END,
+  T.HEIGHT_CM = CASE WHEN T.HEIGHT_CM IS NULL THEN S.HEIGHT_CM ELSE T.HEIGHT_CM END,
+  T.WEIGHT_KG = CASE WHEN T.WEIGHT_KG IS NULL THEN S.WEIGHT_KG ELSE T.WEIGHT_KG END,
+  T.THROW_HAND = CASE WHEN T.THROW_HAND IS NULL THEN S.THROW_HAND ELSE T.THROW_HAND END,
+  T.BAT_HAND = CASE WHEN T.BAT_HAND IS NULL THEN S.BAT_HAND ELSE T.BAT_HAND END
+WHEN NOT MATCHED THEN
+  INSERT (PLAYER_ID, MAIN_POSITION_ID, PLAYER_NAME, BIRTH_DATE, HEIGHT_CM, WEIGHT_KG, THROW_HAND, BAT_HAND)
+  VALUES (S.PLAYER_ID, S.MAIN_POSITION_ID, S.PLAYER_NAME, S.BIRTH_DATE, S.HEIGHT_CM, S.WEIGHT_KG, S.THROW_HAND, S.BAT_HAND);
+
+PROMPT Inserting closed player-team history rows only...
+MERGE INTO KBO_PLAYER_TEAM_HIST T
+USING (
+    SELECT 50036 AS PLAYER_ID, DATE '2020-03-01' AS START_DATE, 5 AS TEAM_ID, DATE '2020-11-30' AS END_DATE, NULL AS UNIFORM_NO FROM DUAL
+    UNION ALL
+    SELECT 50036, DATE '2021-03-01', 7, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 50054, DATE '2020-03-01', 5, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 50150, DATE '2020-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 50167, DATE '2021-03-01', 1, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 50600, DATE '2020-03-01', 4, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 50650, DATE '2021-03-01', 4, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 50859, DATE '2020-03-01', 6, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 51344, DATE '2021-03-01', 10, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 51526, DATE '2023-03-01', 7, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 51994, DATE '2022-03-01', 9, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 53375, DATE '2023-03-01', 10, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 53554, DATE '2023-03-01', 7, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 54354, DATE '2024-03-01', 10, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 54444, DATE '2024-03-01', 3, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60146, DATE '2015-03-01', 1, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60337, DATE '2014-03-01', 6, DATE '2017-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60337, DATE '2019-03-01', 5, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60337, DATE '2020-03-01', 1, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60558, DATE '2011-03-01', 7, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60558, DATE '2017-03-01', 5, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60559, DATE '2010-03-01', 7, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60559, DATE '2021-03-01', 5, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60768, DATE '2012-03-01', 8, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 60768, DATE '2020-03-01', 6, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61102, DATE '2011-03-01', 1, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61268, DATE '2011-03-01', 2, DATE '2015-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61268, DATE '2018-03-01', 10, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61353, DATE '2011-03-01', 10, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61353, DATE '2019-03-01', 6, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61365, DATE '2011-03-01', 10, DATE '2015-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61643, DATE '2011-03-01', 4, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 61666, DATE '2012-03-01', 4, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62146, DATE '2012-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62234, DATE '2012-03-01', 2, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62234, DATE '2020-03-01', 4, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62244, DATE '2012-03-01', 2, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62360, DATE '2014-03-01', 10, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62363, DATE '2012-03-01', 10, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62415, DATE '2013-03-01', 3, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62558, DATE '2013-03-01', 7, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62558, DATE '2021-03-01', 5, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62754, DATE '2012-03-01', 8, DATE '2014-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62802, DATE '2012-03-01', 6, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62802, DATE '2019-03-01', 5, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62884, DATE '2017-03-01', 6, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62925, DATE '2013-03-01', 9, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62925, DATE '2022-03-01', 2, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62925, DATE '2023-03-01', 6, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62931, DATE '2013-03-01', 9, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62934, DATE '2013-03-01', 9, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62947, DATE '2013-03-01', 9, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62951, DATE '2013-03-01', 9, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 62951, DATE '2019-03-01', 2, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63123, DATE '2016-03-01', 1, DATE '2017-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63123, DATE '2018-03-01', 6, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63248, DATE '2013-03-01', 2, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63260, DATE '2016-03-01', 2, DATE '2017-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63260, DATE '2018-03-01', 9, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63260, DATE '2019-03-01', 4, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63342, DATE '2013-03-01', 10, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63722, DATE '2013-03-01', 8, DATE '2013-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63950, DATE '2013-03-01', 9, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63950, DATE '2020-03-01', 4, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63960, DATE '2013-03-01', 9, DATE '2013-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 63960, DATE '2014-03-01', 10, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64006, DATE '2015-03-01', 5, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64017, DATE '2015-03-01', 5, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64022, DATE '2015-03-01', 7, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64101, DATE '2020-03-01', 1, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64115, DATE '2015-03-01', 1, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64153, DATE '2015-03-01', 1, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64468, DATE '2015-03-01', 3, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64504, DATE '2015-03-01', 7, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64560, DATE '2014-03-01', 7, DATE '2014-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64560, DATE '2015-03-01', 5, DATE '2015-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64580, DATE '2020-03-01', 4, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64596, DATE '2014-03-01', 7, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64768, DATE '2014-03-01', 8, DATE '2015-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64768, DATE '2019-03-01', 6, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64984, DATE '2015-03-01', 9, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 64984, DATE '2020-03-01', 4, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65040, DATE '2015-03-01', 5, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65056, DATE '2015-03-01', 5, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65062, DATE '2015-03-01', 5, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65117, DATE '2019-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65132, DATE '2015-03-01', 1, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65320, DATE '2016-03-01', 10, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65320, DATE '2023-03-01', 1, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65343, DATE '2015-03-01', 10, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65411, DATE '2020-03-01', 6, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65464, DATE '2016-03-01', 6, DATE '2017-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65586, DATE '2018-03-01', 7, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65586, DATE '2020-03-01', 10, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65639, DATE '2015-03-01', 4, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65639, DATE '2020-03-01', 9, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 65905, DATE '2019-03-01', 9, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66112, DATE '2018-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66354, DATE '2016-03-01', 10, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66606, DATE '2016-03-01', 4, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66657, DATE '2016-03-01', 4, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66662, DATE '2018-03-01', 4, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66706, DATE '2018-03-01', 8, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66838, DATE '2016-03-01', 6, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66838, DATE '2019-03-01', 3, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66917, DATE '2017-03-01', 9, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 66928, DATE '2016-03-01', 9, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 67005, DATE '2017-03-01', 5, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 67116, DATE '2019-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 67419, DATE '2021-03-01', 3, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 67504, DATE '2017-03-01', 7, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 67644, DATE '2017-03-01', 4, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 67644, DATE '2023-03-01', 7, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 67900, DATE '2021-03-01', 9, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68043, DATE '2018-03-01', 5, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68205, DATE '2018-03-01', 2, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68242, DATE '2022-03-01', 2, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68362, DATE '2019-03-01', 10, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68362, DATE '2020-03-01', 7, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68419, DATE '2018-03-01', 3, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68504, DATE '2020-03-01', 7, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68639, DATE '2018-03-01', 4, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68830, DATE '2019-03-01', 6, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68896, DATE '2021-03-01', 6, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 68928, DATE '2022-03-01', 9, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69045, DATE '2019-03-01', 5, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69045, DATE '2020-03-01', 2, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69113, DATE '2021-03-01', 1, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69203, DATE '2019-03-01', 2, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69207, DATE '2019-03-01', 2, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69516, DATE '2019-03-01', 7, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69727, DATE '2019-03-01', 8, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 69745, DATE '2019-03-01', 8, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 71837, DATE '2002-03-01', 6, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 71837, DATE '2024-03-01', 8, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 72443, DATE '2002-03-01', 3, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 72523, DATE '2002-03-01', 7, DATE '2002-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 72523, DATE '2004-03-01', 6, DATE '2015-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 72523, DATE '2016-03-01', 4, DATE '2017-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 72523, DATE '2018-03-01', 7, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 72523, DATE '2021-03-01', 1, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 72523, DATE '2022-03-01', 6, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73113, DATE '2003-03-01', 1, DATE '2014-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73117, DATE '2004-03-01', 1, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73117, DATE '2017-03-01', 3, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73211, DATE '2003-03-01', 2, DATE '2015-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73211, DATE '2016-03-01', 7, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73801, DATE '2003-03-01', 6, DATE '2012-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73801, DATE '2013-03-01', 4, DATE '2014-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73801, DATE '2015-03-01', 8, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 73801, DATE '2019-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 74163, DATE '2004-03-01', 1, DATE '2004-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 74163, DATE '2005-03-01', 4, DATE '2013-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 74163, DATE '2014-03-01', 8, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 74540, DATE '2004-03-01', 7, DATE '2017-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 75125, DATE '2005-03-01', 1, DATE '2010-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 75125, DATE '2011-03-01', 10, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 75125, DATE '2022-03-01', 5, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 75566, DATE '2005-03-01', 7, DATE '2008-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 75566, DATE '2009-03-01', 2, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 75566, DATE '2017-03-01', 3, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 75867, DATE '2013-03-01', 9, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76118, DATE '2014-03-01', 9, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76225, DATE '2007-03-01', 2, DATE '2007-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76225, DATE '2018-03-01', 7, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76232, DATE '2007-03-01', 2, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76232, DATE '2019-03-01', 9, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76267, DATE '2006-03-01', 2, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76267, DATE '2021-03-01', 6, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76290, DATE '2006-03-01', 2, DATE '2015-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76313, DATE '2007-03-01', 10, DATE '2009-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76313, DATE '2010-03-01', 7, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76430, DATE '2008-03-01', 3, DATE '2009-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76430, DATE '2010-03-01', 10, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76430, DATE '2021-03-01', 6, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 76812, DATE '2006-03-01', 6, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 77211, DATE '2008-03-01', 2, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 77263, DATE '2008-03-01', 2, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 77532, DATE '2007-03-01', 7, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 77532, DATE '2022-03-01', 9, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 77564, DATE '2007-03-01', 7, DATE '2009-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 77564, DATE '2010-03-01', 10, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 77564, DATE '2019-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78122, DATE '2008-03-01', 1, DATE '2012-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78122, DATE '2013-03-01', 9, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78122, DATE '2022-03-01', 3, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78135, DATE '2010-03-01', 1, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78168, DATE '2008-03-01', 1, DATE '2008-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78168, DATE '2012-03-01', 10, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78168, DATE '2021-03-01', 1, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78288, DATE '2008-03-01', 2, DATE '2016-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78352, DATE '2009-03-01', 10, DATE '2012-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78352, DATE '2013-03-01', 9, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78352, DATE '2022-03-01', 2, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78352, DATE '2023-03-01', 10, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78548, DATE '2009-03-01', 7, DATE '2014-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78756, DATE '2008-03-01', 8, DATE '2020-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78756, DATE '2021-03-01', 3, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78756, DATE '2023-03-01', 8, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 78756, DATE '2024-03-01', 7, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79140, DATE '2009-03-01', 1, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79192, DATE '2014-03-01', 1, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79215, DATE '2009-03-01', 2, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79240, DATE '2012-03-01', 2, DATE '2024-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79365, DATE '2010-03-01', 10, DATE '2021-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79365, DATE '2022-03-01', 4, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79402, DATE '2009-03-01', 3, DATE '2022-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79456, DATE '2009-03-01', 3, DATE '2018-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79456, DATE '2019-03-01', 10, DATE '2023-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79608, DATE '2009-03-01', 4, DATE '2019-11-30', NULL FROM DUAL
+    UNION ALL
+    SELECT 79608, DATE '2020-03-01', 7, DATE '2023-11-30', NULL FROM DUAL
+) S
+ON (T.PLAYER_ID = S.PLAYER_ID AND T.START_DATE = S.START_DATE)
+WHEN NOT MATCHED THEN
+  INSERT (PLAYER_ID, START_DATE, TEAM_ID, END_DATE, UNIFORM_NO)
+  VALUES (S.PLAYER_ID, S.START_DATE, S.TEAM_ID, S.END_DATE, S.UNIFORM_NO);
+
+PROMPT Supplemental data verification before commit:
+SELECT COUNT(*) AS POSITION_ROWS FROM KBO_POSITION;
+SELECT COUNT(*) AS PLAYER_ROWS, COUNT(HEIGHT_CM) AS PLAYERS_WITH_HEIGHT, COUNT(WEIGHT_KG) AS PLAYERS_WITH_WEIGHT, COUNT(THROW_HAND) AS THROW_HAND_VALUES, COUNT(BAT_HAND) AS BAT_HAND_VALUES FROM KBO_PLAYER;
+SELECT COUNT(CASE WHEN END_DATE IS NOT NULL THEN 1 END) AS CLOSED_HISTORY_ROWS, COUNT(CASE WHEN END_DATE IS NULL THEN 1 END) AS CURRENT_HISTORY_ROWS FROM KBO_PLAYER_TEAM_HIST;
+
+COMMIT;

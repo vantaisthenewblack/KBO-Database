@@ -1,0 +1,12 @@
+-- Run as a database security administrator with CREATE ROLE and grant privileges.
+-- Creates a role only; it does not create a login account or assign the role to a user.
+-- The role can connect and read the four KBO reporting views, but cannot modify data.
+WHENEVER SQLERROR EXIT SQL.SQLCODE ROLLBACK
+
+CREATE ROLE KBO_DATA_READER;
+
+GRANT CREATE SESSION TO KBO_DATA_READER;
+GRANT SELECT ON PROJECT_USER.V_GAME_RESULT TO KBO_DATA_READER;
+GRANT SELECT ON PROJECT_USER.V_SEASON_BATTER_STATS TO KBO_DATA_READER;
+GRANT SELECT ON PROJECT_USER.V_SEASON_PITCHER_STATS TO KBO_DATA_READER;
+GRANT SELECT ON PROJECT_USER.V_SEASON_TEAM_STANDINGS TO KBO_DATA_READER;
